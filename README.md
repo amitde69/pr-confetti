@@ -15,6 +15,15 @@ gh repo clone amitde69/pr-confetti && ./pr-confetti/install.sh
 It builds on your machine, starts now and at every login, and throws one burst
 to show it works. It watches the pull requests of whoever `gh` is logged in as.
 
+macOS announces a new login item with an "App Background Activity" notice. To
+skip the login item, and so the notice, install with:
+
+```bash
+./pr-confetti/install.sh --no-login
+```
+
+It then runs only until you log out or restart.
+
 ## Use
 
 ```bash
