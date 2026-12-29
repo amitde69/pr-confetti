@@ -2,7 +2,7 @@
 // throws confetti over every screen when one of your pull requests is approved.
 import AppKit
 
-let pollInterval: TimeInterval = 300
+let pollInterval: TimeInterval = 120
 let confettiSeconds: TimeInterval = 5  // long enough for every piece to leave the screen
 
 struct Approval: Equatable {

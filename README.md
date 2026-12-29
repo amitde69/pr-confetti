@@ -22,7 +22,7 @@ pkill -USR1 -x pr-confetti                   # fire confetti now
 tail -f ~/Library/Logs/pr-confetti.log       # see what it is doing
 ```
 
-It checks GitHub every 5 minutes and only celebrates approvals submitted after
+It checks GitHub every 2 minutes and only celebrates approvals submitted after
 its first run.
 
 **Update:** `git -C pr-confetti pull && ./pr-confetti/install.sh`
